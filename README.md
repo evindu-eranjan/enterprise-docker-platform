@@ -85,7 +85,7 @@ Local credentials and backup files are excluded from version control.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/enterprise-docker-platform.git
+git clone https://github.com/evindu-eranjan/enterprise-docker-platform.git
 cd enterprise-docker-platform
 ```
 
